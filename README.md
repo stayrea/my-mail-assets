@@ -1,0 +1,2 @@
+# my-mail-assets
+treezo
